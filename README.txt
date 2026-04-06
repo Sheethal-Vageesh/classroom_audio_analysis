@@ -1,4 +1,4 @@
-# 📚 Classroom Audio Analysis MVP
+#Classroom Audio Analysis MVP
 
 ## 🔍 Overview
 
