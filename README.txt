@@ -10,27 +10,27 @@ This project presents a lightweight system to analyze classroom audio recordings
 
 The system follows a multi-step pipeline:
 
-### 1. Audio Input
-- Users upload classroom audio in `.mp3` or `.wav` format.
-- `.mp3` files are converted to `.wav` for compatibility.
+### 1️⃣ Audio Input
+- Users upload classroom audio in `.mp3` or `.wav` format  
+- `.mp3` files are converted to `.wav` for compatibility  
 
-### 2. Speech Recognition
-- The audio is divided into smaller chunks (20–30 seconds).
-- Each chunk is transcribed using Google Speech Recognition.
-- Transcriptions are combined to form the final transcript.
+### 2️⃣ Speech Recognition
+- Audio is divided into smaller chunks (20–30 seconds)  
+- Each chunk is transcribed using Google Speech Recognition  
+- Transcriptions are combined into a final transcript  
 
-### 3. Audio Analysis
-- Audio energy (RMS) is computed using `librosa`.
-- High-energy segments are assumed to represent **teacher speech**.
-- Low-energy segments are considered **silence**.
-- Remaining segments are approximated as **student speech**.
+### 3️⃣ Audio Analysis
+- Audio energy (RMS) is computed using `librosa`  
+- High-energy segments → **Teacher speech**  
+- Low-energy segments → **Silence**  
+- Remaining segments → **Student speech (approximation)**  
 
-### 4. Text-Based Analysis
-- Questions are identified using keyword-based rules and punctuation.
-- Student responses are estimated based on short sentence detection.
+### 4️⃣ Text-Based Analysis
+- Questions detected using keywords + punctuation  
+- Student responses estimated using short sentence detection  
 
-### 5. Metric Calculation
-- Engagement metrics are computed using speech time and interaction counts.
+### 5️⃣ Metric Calculation
+- Engagement metrics computed using speech time and interaction counts  
 
 ---
 
@@ -39,6 +39,8 @@ The system follows a multi-step pipeline:
 ### 1. Teacher Dominance Ratio (TDR)
 
 **Formula:**
+```text
+TDR = Teacher Speaking Time / Total Speaking Time
 TDR = Teacher Speaking Time / Total Speaking Time
 
 **Description:**  
